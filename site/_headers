@@ -1,0 +1,26 @@
+/*
+X-Content-Type-Options: nosniff
+X-Frame-Options: SAMEORIGIN
+Referrer-Policy: strict-origin-when-cross-origin
+Permissions-Policy: camera=(), microphone=(), geolocation=()
+
+/noesis/static/*
+Cache-Control: public, max-age=31536000, immutable
+
+/noesis/static/contentIndex.json
+Cache-Control: no-cache
+
+/noesis/static/searchIndex.json
+Cache-Control: no-cache
+
+/noesis/static/explorerTree.json
+Cache-Control: no-cache
+
+/noesis/sw.js
+Cache-Control: no-cache
+
+/noesis/
+Cache-Control: no-cache
+
+/noesis/*.html
+Cache-Control: no-cache

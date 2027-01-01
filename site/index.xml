@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?><rss version="2.0"><channel><title>Noesis</title><link>https://meto-data.github.io/noesis/</link><description>Noesis</description><item><title>proje-01-akilli-ayna-ve-gardrop</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-01-akilli-ayna-ve-gardrop</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Karşılaştırma Özeti
+Proje Kart / SBC Temel Sensörler Aktüatörler / Çıkışlar İletişim / Arayüz 
+1. Akademik Asistanlı ve Jest Kontrollü Akıllı Ayna Raspberry Pi 4B DHT22, PIR, LDR (DO), APDS-</description></item><item><title>proje-02-akilli-ev-guvenlik-ve-aydinlatma</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-02-akilli-ev-guvenlik-ve-aydinlatma</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Karşılaştırma Özeti
+Proje Kart / SBC Temel Sensörler Aktüatörler / Çıkışlar İletişim / Arayüz 
+1. Çoklu Sensörlü Ev Güvenlik ve Ortam İzleyici Raspberry Pi 3B+ MQ-2, DHT11, HC-SR501 PIR Akti</description></item><item><title>proje-03-akilli-otopark-ve-ulasim</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-03-akilli-otopark-ve-ulasim</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Karşılaştırma Özeti
+Proje Kart / SBC Temel Sensörler Aktüatörler / Çıkışlar İletişim / Arayüz 
+1. RFID Girişli ve Park Yeri Algılamalı Akıllı Otopark Raspberry Pi 3B+ RC522 RFID, 3x HC-SR04 </description></item><item><title>proje-04-akilli-cop-ve-geri-donusum</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-04-akilli-cop-ve-geri-donusum</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Karşılaştırma Özeti
+Proje Kart / SBC Temel Sensörler Aktüatörler / Çıkışlar İletişim / Arayüz 
+1. Görüntü Tanımalı İki Bölmeli Akıllı Çöp Ayrıştırma Raspberry Pi 4B OV5647 CSI kamera, HC-SR0</description></item><item><title>proje-05-saglik-ilac-ve-erisim</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-05-saglik-ilac-ve-erisim</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Karşılaştırma Özeti
+Proje Kart / SBC Temel Sensörler Aktüatörler / Çıkışlar İletişim / Arayüz 
+1. Ultrasonik ve Titreşimli Akıllı Baston Raspberry Pi HC-SR04 (1k/2k bölücü) Pasif PWM buzzer,</description></item><item><title>proje-06-tarim-saksi-sera-ve-akvaryum</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-06-tarim-saksi-sera-ve-akvaryum</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Tarım, saksı, sera, teraryum ve akvaryum otomasyonuna odaklanan 8 proje; analog sensör okuma (MCP3008 / ADS1115), 3.3V/5V seviye uyumu, röle izolasyonu, histerezis, zamanlanmış aktüatör kont</description></item><item><title>proje-07-evcil-hayvan-ve-besleme</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-07-evcil-hayvan-ve-besleme</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Evcil hayvan ve çiftlik besleme sistemlerine odaklanan 7 proje; ultrasonik/şamandıralı seviye ölçümü, yük hücresi (Load Cell + HX711) ile kapalı çevrim gramaj kontrolü, step/servo motor sürü</description></item><item><title>proje-08-yangin-gaz-afet-ve-ortam</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-08-yangin-gaz-afet-ve-ortam</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Yangın, yanıcı gaz, karbonmonoksit, deprem ve kapalı alan/depo ortam izlemeye odaklanan 10 proje; 5V gaz sensörlerinde gerilim bölücü koruması, STA/LTA ve çoğunluk oylaması gibi yanlış alarm</description></item><item><title>proje-09-robotik-araclar-ve-masaustu</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-09-robotik-araclar-ve-masaustu</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Otonom/uzaktan kontrollü robot araçlar, masaüstü üretkenlik/ergonomi istasyonları, etkileşimli müzik kontrolcüsü, yardımcı görme cihazı ve akıllı kurutucuyu kapsayan 9 proje; L298N H-köprüsü</description></item><item><title>proje-10-kurumsal-rfid-stok-enerji-ve-muze</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS2023-bilgisayar-donanimi/proje-10-kurumsal-rfid-stok-enerji-ve-muze</link><description>Test Modülü
+Bilgisayar Donanımı Test Modülüne Git
+Kurumsal enerji yönetimi, müze vitrini koruma, personel/şantiye geçiş kontrolü, RFID+QR stok takibi, sınav salonu doluluk yönetimi ve mağaza yoğunluk analitiğine odaklanan 8 proje; çift yönl</description></item><item><title>CALISMA_NOTU_PROJELER</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS3023-bilisim_sistemleri_analizi/Ekler/CALISMA_NOTU_PROJELER</link><description>1. Altı Ana Sınav Örüntüsü (Tuzaklar ve İyi Örnekler)
+Örüntü 1: Stok İzleme vs. Stok Yönetimi, Reçete, Fire ve WIP
+&quot;Rafta kaç tane var?&quot; demek stok izlemedir. Gerçek stok yönetimi; güvenlik stoku, teslim süresi, talep değişkenliği, otomatik</description></item><item><title>0.1 - Sistem Analizi ve Yönetimi: Özet Slaytlar (2026)</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS3023-bilisim_sistemleri_analizi/ybs3023-0.1-sistem-analizi-2026</link><description>Sistem Analizi ve Yönetimi - Özet Slayt Notları (2026)
+1. Tarihsel Arka Plan: Analitik Yaklaşımdan Sistem Yaklaşımına [s. 2-24]
+1.1. Otomasyon ve Uzmanlaşma [s. 2-3]
+1910&#39;lu yıllar: Uygulamalı bilimlerde uzmanlaşma gelişti, teknoloji çok hı</description></item><item><title>0.2 - Değişen Çevre ve İşletmeye Etkisi (2025)</title><link>https://meto-data.github.io/noesis/0-ybs-notlari/YBS3023-bilisim_sistemleri_analizi/ybs3023-0.2-degisen-cevre-2025</link><description>Bilişim Sistemleri Analizi ve Tasarımı - Değişen Çevre ve İşletmeye Etkisi (2025)
+Sunumun Ana Kurgusu
+Deste iki aynı eşmerkezli çevre şeması arasına işletme alt sistemlerini yerleştirir:
+Açılış [s. 2]: Çevre koşullarından işletmenin amaçlar</description></item><item><title>Alacaklı</title><link>https://meto-data.github.io/noesis/Depo/Kavramlar/hukuk/Alacaklı</link><description>Bir borç ilişkisinde borcun konusu olan edimin yerine getirilmesini borçludan talep etme yetkisine sahip aktif taraftır. Sahip olduğu Alacak Hakkı nispi nitelikte olduğundan yalnızca borç ilişkisi içindeki borçluya karşı ileri sürülebilir. </description></item><item><title>Altsoy</title><link>https://meto-data.github.io/noesis/Depo/Kavramlar/hukuk/Altsoy</link><description>Bir kişiden doğum yoluyla türeyen ve düz çizgide aşağıya doğru inen Kan Hısımlığı grubudur. Çocuk, torun ve torunun çocuğu altsoyu oluşturur; babadan kıza veya büyükanneden toruna doğru inildikçe altsoy belirlenir. Derece hesabında her doğu</description></item></channel></rss>

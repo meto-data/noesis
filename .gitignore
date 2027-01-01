@@ -1,0 +1,12 @@
+*.key
+*.key.json
+*.pem
+*private*
+*secret*
+.env*
+.noesis-cache.json
+.noesis-media-cache/
+*.tmp
+*.bak
+noesis.toml
+quiz-taslak/
